@@ -1,4 +1,4 @@
-// When the Mountain Calls — make.fun hand-in (Node 22, standard library
+// When the Mountain Calls: make.fun hand-in (Node 22, standard library
 // only). Copies the static game/ and the screenshots/ beside this file to
 // /output and writes /output/dossier.json with make.fun's game library,
 // unchanged, so the gate's rebuilt dossier matches byte for byte.
