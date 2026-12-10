@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #10161d; color: #d7e1ea;
+         font-family: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace; }
+  header { padding: 10px 18px 2px; display: flex; gap: 18px; align-items: baseline; }
+  h1 { font-size: 26px; margin: 0; color: #ffd75e; letter-spacing: 1px; }
+  header p { margin: 0; color: #93a5b5; font-size: 14px; }
+  main { display: flex; gap: 16px; padding: 10px 18px 16px; align-items: flex-start; }
+  #map { margin: 0; background: #161e27; border: 2px solid #2c3a48; border-radius: 8px;
+         padding: 12px 16px; font-size: 27px; line-height: 1.12; letter-spacing: 3px; }
+  #panel { width: 430px; font-size: 15px; line-height: 1.45; }
+  #panel .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0; }
+  #panel .row span { color: #7d8fa0; }
+  .quest { color: #ffd75e; font-weight: 700; font-size: 17px; margin-top: 8px; }
+  .clue { color: #a8e6c5; margin: 4px 0; }
+  .minimap { margin: 8px 0; line-height: 1.9; }
+  .minimap .cell { display: inline-block; width: 44px; text-align: center; margin-right: 6px;
+                   border: 1px solid #2c3a48; border-radius: 4px; color: #93a5b5; }
+  .minimap .here { background: #3a2f10; color: #ffd75e; border-color: #ffd75e; font-weight: 700; }
+  .hp { color: #7ee787; }
+  .intent { background: #5a1f2b; border: 1px solid #ff7b72; border-radius: 6px;
+            padding: 8px 10px; margin: 10px 0; color: #ffd7d5; font-weight: 700; }
+  .near { background: #2b2413; border: 1px solid #d29922; border-radius: 6px; padding: 8px 10px; margin: 10px 0; }
+  .changed { background: #14304a; border: 1px solid #4a90d9; border-radius: 6px; padding: 8px 10px; margin: 10px 0; }
+  .log { color: #b8c9d8; min-height: 66px; margin-top: 10px; }
+  .outcome { border-radius: 6px; padding: 12px; margin: 10px 0; font-weight: 700; font-size: 17px; }
+  .outcome.won { background: #12351f; border: 2px solid #7ee787; }
+  .outcome.lost { background: #3d1420; border: 2px solid #ff3860; }
+  .outcome span { font-weight: 400; font-size: 14px; color: #b8c9d8; }
+  .keys { color: #7d8fa0; margin-top: 10px; font-size: 13px; }
+  .credits { color: #5f7182; margin-top: 6px; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>WHEN THE MOUNTAIN CALLS</h1>
+  <p>an ASCII roguelike · nine regions · one @ · gear opens the way</p>
+</header>
+<main>
+  <pre id="map"></pre>
+  <section id="panel"></section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
